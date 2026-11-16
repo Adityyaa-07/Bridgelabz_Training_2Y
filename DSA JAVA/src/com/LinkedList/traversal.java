@@ -1,4 +1,4 @@
-package com.LinkedList.Basic;
+package com.LinkedList;
 
 public class traversal {
     public static class Node{
@@ -31,8 +31,7 @@ public class traversal {
         }
         System.out.println("END");
     }
-
-    static void main(String[] args) {
+    public static void main (String[] args){
         insertAtEnd(20);
         insertAtEnd(30);
         insertAtEnd(40);
